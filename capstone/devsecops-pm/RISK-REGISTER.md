@@ -1,16 +1,23 @@
-# Risk Register
+Risk register
 
-Score = likelihood (1-5) x impact (1-5).
+Each score is likelihood times impact, both rated from 1 to 5.
 
-| # | Risk | L | I | Score | Owner | Mitigation |
-|---|---|---|---|---|---|---|
-| R1 | A new required check never reports and nobody can merge | 4 | 5 | 20 | Sam Whitfield | Add checks as non-required first, confirm on real PRs, keep a written removal command in the runbook |
-| R2 | Not enough time before the Dec 13 deadline | 5 | 4 | 20 | Andrew | Follow the compressed plan, protect evidence files first, commit every evening |
-| R3 | Rebuild fails because the tfvars example file is missing | 4 | 4 | 16 | Andrew | Restore the example file and test it in the rebuild |
-| R4 | Old release image missing on a new machine, so rollback has nothing to go back to | 4 | 4 | 16 | Andrew | Build and import both image tags before the rollback test |
-| R5 | Release tags created but never pushed | 3 | 4 | 12 | Andrew | Push tags explicitly and check with git ls-remote --tags |
-| R6 | Local hooks not installed on a fresh clone | 4 | 3 | 12 | Andrew | pre-commit install is in the README run section |
-| R7 | A check is red on clean code and trains people to ignore it | 3 | 4 | 12 | Marcus Reyes | Tune false alarms with documented exceptions, as done for shellcheck |
-| R8 | A hand change to the cluster is silently undone by the next deploy | 3 | 3 | 9 | Sam Whitfield | All lasting changes go through OpenTofu and pull requests |
-| R9 | The protection rules are removed without anyone noticing | 3 | 5 | 15 | Elena Brandt | Keep the ruleset file in git and record the required checks before and after |
-| R10 | Evidence cannot be reproduced or contains invented output | 2 | 5 | 10 | Elena Brandt | Evidence files hold real command output only |
+Risk 1. A new required check never reports and nobody can merge. Likelihood 4, impact 5, score 20. Owner: Sam. Plan: add new checks as optional first, confirm they report on real pull requests, and keep a written way to remove a required check in the runbook.
+
+Risk 2. There is not enough time before the December 13 deadline. Likelihood 5, impact 4, score 20. Owner: Andrew. Plan: follow the short plan, save evidence first, and commit every evening.
+
+Risk 3. The rebuild fails because the secrets example file is missing. Likelihood 4, impact 4, score 16. Owner: Andrew. Plan: the file is restored and the rebuild will test it.
+
+Risk 4. The old version is missing on a new machine, so a rollback has nothing to go back to. Likelihood 4, impact 4, score 16. Owner: Andrew. Plan: build and import both versions before any rollback test.
+
+Risk 5. The protection rules are switched off without anyone noticing. Likelihood 3, impact 5, score 15. Owner: Elena. Plan: keep the rules file in git and record the required checks before and after.
+
+Risk 6. Version tags are created but never pushed. Likelihood 3, impact 4, score 12. Owner: Andrew. Plan: push tags on purpose and check them with git ls-remote.
+
+Risk 7. The local hooks are not installed on a fresh copy. Likelihood 4, impact 3, score 12. Owner: Andrew. Plan: the install step is in the README.
+
+Risk 8. A check shows red on clean code and people learn to ignore it. Likelihood 3, impact 4, score 12. Owner: Marcus. Plan: tune false alarms with written reasons, as was done for shellcheck.
+
+Risk 9. A hand change to the cluster is undone by the next deploy. Likelihood 3, impact 3, score 9. Owner: Sam. Plan: make every lasting change through OpenTofu and a pull request.
+
+Risk 10. The evidence cannot be reproduced or contains made up output. Likelihood 2, impact 5, score 10. Owner: Elena. Plan: evidence files hold real command output only.

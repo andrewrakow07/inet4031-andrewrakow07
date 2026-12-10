@@ -1,11 +1,17 @@
-# Roadmap
-Board: https://github.com/andrewrakow07/inet4031-andrewrakow07/milestones
-Quarterly business review (demo day): Dec 13, 2026.
-| Milestone | Target date | What Dana gets | Owner | Status |
-|---|---|---|---|---|
-| Safety checks live | Dec 10 | Risky changes are flagged before they reach production | Andrew | Done |
-| First release v1.0.0 | Dec 10 | A named version with the exact app image it runs | Andrew | Done |
-| Second release and rollback | Dec 11 | Proof we can go back in under 5 minutes | Andrew | Done |
-| Rebuild and status report | Dec 12 | Proof the system rebuilds from the instructions | Andrew | In progress |
-## Not in scope
-New paid services, moving off the single server, changes to the three required jobs.
+Roadmap
+
+Milestones and board: https://github.com/andrewrakow07/inet4031-andrewrakow07/milestones
+The review date I am working toward is December 13, 2026. Every milestone finishes before it.
+
+Milestone 1, safety checks running. Target date December 10. Dana gets automatic warnings before a risky change reaches production. Owner: Andrew. Status: done.
+
+Milestone 2, first numbered version, 1.0.0. Target date December 10. Dana gets a named version with a record of what it contains. Owner: Andrew. Status: done.
+
+Milestone 3, second version and a practice rollback. Target date December 11. Dana gets proof that we can go back to the older version in under 5 minutes. Owner: Andrew. Status: done.
+
+Milestone 4, rebuild and status report. Target date December 12. Dana gets proof that the whole system can be rebuilt from the instructions, plus a one page update. Owner: Andrew. Status: in progress.
+
+Not in scope
+New paid services.
+Moving off the single server.
+Changes to the three required checks.

@@ -1,16 +1,23 @@
-# RACI
+RACI chart
 
-R = does the work, A = owns the outcome (exactly one per row), C = gives input, I = kept updated.
+Responsible does the work. Accountable owns the result, and there is exactly one for each activity. Consulted gives input. Informed is kept up to date.
 
-| Activity | Andrew | Sam Whitfield | Marcus Reyes | Dana Okafor | Elena Brandt |
-|---|---|---|---|---|---|
-| Add a new automatic check | R | C | A | I | I |
-| Approve making a check required | R | C | A | I | I |
-| Merge a change to master | R | A | I | I | I |
-| Cut a release (tag + image) | R | C | A | I | I |
-| Roll back a release | R | A | C | I | I |
-| Keep branch protection working | R | A | I | I | C |
-| Record who approved each change | R | C | I | I | A |
-| Maintain the roadmap | A | C | C | I | I |
-| Keep the risk register | A | C | C | I | I |
-| Send the status report | R | C | I | A | I |
+Add a new automatic check. Responsible: Andrew. Accountable: Marcus. Consulted: Sam. Informed: Dana and Elena.
+
+Approve making a check required. Responsible: Andrew. Accountable: Marcus. Consulted: Sam. Informed: Dana and Elena.
+
+Merge a change to master. Responsible: Andrew. Accountable: Sam. Informed: Marcus, Dana and Elena.
+
+Cut a release. Responsible: Andrew. Accountable: Marcus. Consulted: Sam. Informed: Dana and Elena.
+
+Roll back a release. Responsible: Andrew. Accountable: Sam. Consulted: Marcus. Informed: Dana and Elena.
+
+Keep branch protection working. Responsible: Andrew. Accountable: Sam. Consulted: Elena. Informed: Marcus and Dana.
+
+Record who approved each change. Responsible: Andrew. Accountable: Elena. Consulted: Sam. Informed: Marcus and Dana.
+
+Maintain the roadmap. Accountable: Andrew, who also does the work. Consulted: Sam and Marcus. Informed: Dana.
+
+Keep the risk register. Accountable: Andrew, who also does the work. Consulted: Sam and Marcus. Informed: Dana and Elena.
+
+Send the status report. Accountable: Andrew, who also does the work. Consulted: Sam. Informed: Dana and Marcus.

@@ -1,0 +1,81 @@
+Gate runs recorded Thu Dec 10 01:06:11 AM UTC 2026
+Required: tofu fmt and validate, render the Prometheus chart, security scan
+New checks: hadolint, shellcheck, trivy-scan, performance smoke test
+
+Note: PR #27 shows shellcheck and trivy-scan red. They flagged real baseline findings (intentional shell quoting and a missing USER line). PR #28 fixed them.
+
+=== PR #27 (merged) ===
+Add week 11 evidence, new checks and drafts
+shellcheck	fail	4s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642198/job/148798065313	
+trivy-scan	fail	7s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642198/job/148798063598	
+hadolint	pass	4s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642198/job/148798063056	
+render the Prometheus chart	pass	8s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642114/job/148798062727	
+security scan	pass	32s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642114/job/148798063093	
+tofu fmt and validate	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48442642114/job/148798063073	
+
+=== PR #28 (merged) ===
+Fix lint findings: shellcheck exceptions and non-root image
+hadolint	pass	7s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443077942/job/148799586836	
+performance smoke test	pass	1m15s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443078006/job/148799586704	
+render the Prometheus chart	pass	8s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443078088/job/148799587390	
+security scan	pass	34s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443078088/job/148799586977	
+shellcheck	pass	6s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443077942/job/148799586858	
+tofu fmt and validate	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443078088/job/148799587243	
+trivy-scan	pass	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443077942/job/148799586543	
+
+=== PR #29 (merged) ===
+Add pre-commit evidence
+hadolint	pass	6s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441276/job/148800829880	
+render the Prometheus chart	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441292/job/148800829129	
+security scan	pass	25s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441292/job/148800829853	
+shellcheck	pass	4s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441276/job/148800829062	
+tofu fmt and validate	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441292/job/148800829657	
+trivy-scan	pass	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443441276/job/148800829532	
+
+=== PR #30 (merged) ===
+Add health endpoint speed test to the performance check
+hadolint	pass	6s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728341/job/148801806541	
+performance smoke test	pass	1m31s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728337/job/148801806214	
+render the Prometheus chart	pass	8s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728361/job/148801806698	
+security scan	pass	27s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728361/job/148801807204	
+shellcheck	pass	7s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728341/job/148801806092	
+tofu fmt and validate	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728361/job/148801807057	
+trivy-scan	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48443728341/job/148801806521	
+
+=== PR #32 (merged) ===
+Add RACI chart and risk register
+hadolint	pass	12s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336224/job/148803898109	
+render the Prometheus chart	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336268/job/148803899027	
+security scan	pass	26s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336268/job/148803899452	
+shellcheck	pass	7s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336224/job/148803898601	
+tofu fmt and validate	pass	8s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336268/job/148803899511	
+trivy-scan	pass	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444336224/job/148803898721	
+
+=== PR #33 (deliberately bad, closed unmerged) ===
+Bad test: Dockerfile runs as root
+hadolint	fail	7s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593573/job/148804827608	
+trivy-scan	fail	11s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593573/job/148804827268	
+performance smoke test	pass	1m28s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593535/job/148804827061	
+render the Prometheus chart	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593578/job/148804828636	
+security scan	pass	23s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593578/job/148804828329	
+shellcheck	pass	5s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593573/job/148804827544	
+tofu fmt and validate	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444593578/job/148804827826	
+
+=== PR #34 (deliberately bad, closed unmerged) ===
+Bad test: unquoted shell variable
+shellcheck	fail	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990985	
+hadolint	pass	6s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990973	
+render the Prometheus chart	pass	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980773	
+security scan	pass	29s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980368	
+tofu fmt and validate	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980845	
+trivy-scan	pass	17s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990645	
+
+=== PR #35 (deliberately bad, closed unmerged) ===
+Bad test: impossible k6 threshold
+performance smoke test	fail	1m29s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133101/job/148806653295	
+hadolint	pass	5s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133080/job/148806654101	
+render the Prometheus chart	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133252/job/148806654154	
+security scan	pass	23s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133252/job/148806654338	
+shellcheck	pass	12s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133080/job/148806653765	
+tofu fmt and validate	pass	9s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133252/job/148806653704	
+trivy-scan	pass	11s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48445133080/job/148806654276	

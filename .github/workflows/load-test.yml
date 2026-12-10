@@ -6,6 +6,7 @@ on:
       - "week-4/app/**"
       - "week-4/docker-compose.yml"
       - "week-10/smoke-test.js"
+      - "week-10/health-test.js"
       - ".github/workflows/load-test.yml"
   workflow_dispatch:
 
@@ -44,6 +45,9 @@ jobs:
 
       - name: Run the smoke test
         run: DURATION=30s k6 run --no-color week-10/smoke-test.js
+
+      - name: Run the health check test
+        run: DURATION=15s k6 run --no-color week-10/health-test.js
 
       - name: Show the app log if anything failed
         if: failure()

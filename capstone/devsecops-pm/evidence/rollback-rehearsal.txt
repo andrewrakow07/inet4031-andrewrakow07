@@ -1,0 +1,39 @@
+Rollback rehearsal Thu Dec 10 01:15:23 AM UTC 2026
+From v1.1.0 (week-4-web:v3) to v1.0.0 (week-4-web:v2), through a pull request
+Deployment image before: docker.io/library/week-4-web:v3
+Tickets before:
+ count 
+-------
+     0
+(1 row)
+
+Merge started: Thu Dec 10 01:15:23 AM UTC 2026
+From https://github.com/andrewrakow07/inet4031-andrewrakow07
+ * branch            master     -> FETCH_HEAD
+   a8d36fc..7e2250d  master     -> origin/master
+Updating a8d36fc..7e2250d
+Fast-forward
+ week-5/web.tf | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Already on 'master'
+Your branch is up to date with 'origin/master'.
+Already up to date.
+deployment "web" successfully rolled out
+Health answered: Thu Dec 10 01:16:34 AM UTC 2026
+Health response: {"status":"ok"}
+Deployment image after: docker.io/library/week-4-web:v2
+Running pods:
+web-6fd95444b5-6hmd8 docker.io/library/week-4-web:v3
+web-7b876d4578-xcx9g docker.io/library/week-4-web:v2
+Tickets after:
+ count 
+-------
+     0
+(1 row)
+
+Elapsed seconds from merge to old image serving /health: 71
+RESULT: PASS, under 5 minutes
+
+Follow-up check Thu Dec 10 01:17:30 AM UTC 2026: the old v3 pod should be gone
+NAME                   READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+web-7b876d4578-xcx9g   1/1     Running   0          81s   10.42.0.115   inet4031   <none>           <none>

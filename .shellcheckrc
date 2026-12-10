@@ -1,0 +1,4 @@
+# SC2016: the single quotes are intentional. The variables must expand inside the db pod, not on this machine.
+disable=SC2016
+# SC2012: ls -1t is used on purpose to pick the newest backup by time. Backup names are our own plain file names.
+disable=SC2012

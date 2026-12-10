@@ -10,3 +10,5 @@ COPY . .
 EXPOSE 5000
 
 CMD ["python", "app.py"]
+
+USER 10001:10001

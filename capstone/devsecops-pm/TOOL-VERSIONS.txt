@@ -1,0 +1,15 @@
+Thu Dec 10 12:39:34 AM UTC 2026
+git version 2.53.0
+gh version 2.46.0 (2025-12-13 Ubuntu 2.46.0-4)
+pre-commit 4.7.0
+yamllint 1.38.0
+ShellCheck - shell script analysis tool
+version: 0.11.0
+Haskell Dockerfile Linter 2.16.1
+Version: 0.77.0
+k6 v2.3.0 (commit/e088784614, go1.26.8, linux/arm64)
+git-cliff 2.14.2
+OpenTofu v1.13.1
+Client Version: v1.36.5+k3s1
+v4.3.1+gc0d08d0
+Docker version 29.8.2, build 7fc2dff

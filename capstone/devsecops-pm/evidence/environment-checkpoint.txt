@@ -1,0 +1,30 @@
+Thu Dec 10 12:39:31 AM UTC 2026
+{"status":"ok"}
+
+NAME       STATUS   ROLES           AGE   VERSION
+inet4031   Ready    control-plane   65d   v1.36.5+k3s1
+NAME                           READY   STATUS    RESTARTS        AGE
+db-68dc786d-q65p6              1/1     Running   2 (16d ago)     27d
+db-exporter-5bd684db7b-wg2cp   1/1     Running   3 (16d ago)     35d
+web-7b876d4578-mrfcv           1/1     Running   3 (5m38s ago)   27d
+2026-11-23 00:52:03 up to date at a51530c
+2026-11-23 00:54:28 up to date at a51530c
+2026-12-10 00:34:11 up to date at a51530c
+2026-12-10 00:36:01 up to date at a51530c
+2026-12-10 00:38:02 up to date at a51530c
+ M .gitignore
+?? .github/workflows/new-checks.yml
+?? README.md
+?? capstone/
+?? week-3/app/.dockerignore
+?? week-3/app/.env.example
+?? week-3/app/Dockerfile
+?? week-4/db-data-persistentvolumeclaim.yaml
+?? week-4/db-deployment.yaml
+?? week-4/db-service.yaml
+github.com
+  ✓ Logged in to github.com account andrewrakow07 (/home/vboxuser1/.config/gh/hosts.yml)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'

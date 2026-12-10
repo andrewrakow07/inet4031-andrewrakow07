@@ -1,0 +1,18 @@
+repos:
+  - repo: local
+    hooks:
+      - id: shellcheck
+        name: shellcheck
+        entry: shellcheck
+        language: system
+        types: [shell]
+      - id: yamllint
+        name: yamllint
+        entry: bash -c '"$HOME/devsecops-pm-venv/bin/yamllint" "$@"' --
+        language: system
+        types: [yaml]
+      - id: hadolint
+        name: hadolint
+        entry: hadolint
+        language: system
+        files: (^|/)Dockerfile$

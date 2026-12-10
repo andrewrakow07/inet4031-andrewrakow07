@@ -1,0 +1,8 @@
+BEFORE: Thu Dec 10 12:44:25 AM UTC 2026
+[]
+Result: no protect-master ruleset was active at the start. Recreated from week-8/ruleset.json.
+
+AFTER RESTORE: Thu Dec 10 12:44:26 AM UTC 2026
+tofu fmt and validate
+render the Prometheus chart
+security scan

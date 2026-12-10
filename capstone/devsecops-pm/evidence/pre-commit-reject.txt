@@ -1,0 +1,18 @@
+Thu Dec 10 12:51:28 AM UTC 2026
+shellcheck...............................................................Failed
+- hook id: shellcheck
+- exit code: 1
+
+In bad-hook-test.sh line 3:
+rm -rf $dir/cache
+       ^--^ SC2086 (info): Double quote to prevent globbing and word splitting.
+
+Did you mean:
+rm -rf "$dir"/cache
+
+For more information:
+  https://www.shellcheck.net/wiki/SC2086 -- Double quote to prevent globbing ...
+
+yamllint.............................................(no files to check)Skipped
+hadolint.............................................(no files to check)Skipped
+commit exit code: 1

@@ -5,7 +5,7 @@ Harborlight Logistics runs statustracker, an incident tracker for its support de
 
 Diagram
 
-~~mermaid
+~~~mermaid
 flowchart TB
   subgraph VM[Local VM]
     HOOKS[Local hooks]
@@ -43,7 +43,7 @@ flowchart TB
   PROM --> WEB
   RULES --> TAGS
   TAGS -. rollback by new pull request .-> PR
-~~
+~~~
 
 How a release flows
 I build the new image and import it into k3s. I point web.tf at it and open a pull request. The required checks run, I merge, and the deploy script applies the change. I check the health page, then tag the release. A rollback is the same path with web.tf pointed back at the older image.

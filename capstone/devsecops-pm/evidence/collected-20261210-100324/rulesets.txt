@@ -1,0 +1,5 @@
+Command: gh api repos/{owner}/{repo}/rulesets
+Time: Thu Dec 10 10:03:29 AM UTC 2026
+
+[{"id":29154234,"name":"protect-master","target":"branch","source_type":"Repository","source":"andrewrakow07/inet4031-andrewrakow07","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5S8tRUzgG827o","_links":{"self":{"href":"https://api.github.com/repos/andrewrakow07/inet4031-andrewrakow07/rulesets/29154234"},"html":{"href":"https://github.com/andrewrakow07/inet4031-andrewrakow07/rules/29154234"}},"created_at":"2026-12-10T00:44:26.379Z","updated_at":"2026-12-10T00:44:26.412Z"}]
+Exit code: 0

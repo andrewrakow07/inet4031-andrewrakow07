@@ -1,0 +1,11 @@
+Command: gh pr checks 34
+Time: Thu Dec 10 10:03:35 AM UTC 2026
+
+shellcheck	fail	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990985	
+hadolint	pass	6s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990973	
+render the Prometheus chart	pass	13s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980773	
+security scan	pass	29s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980368	
+tofu fmt and validate	pass	10s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444938996/job/148805980845	
+trivy-scan	pass	17s	https://github.com/andrewrakow07/inet4031-andrewrakow07/actions/runs/48444939105/job/148805990645	
+
+Exit code: 1

@@ -1,0 +1,9 @@
+Command: kubectl get pods -n default -o wide
+Time: Thu Dec 10 10:03:39 AM UTC 2026
+
+NAME                           READY   STATUS    RESTARTS      AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+db-68dc786d-q65p6              1/1     Running   2 (17d ago)   28d   10.42.0.109   inet4031   <none>           <none>
+db-exporter-5bd684db7b-wg2cp   1/1     Running   3 (17d ago)   35d   10.42.0.110   inet4031   <none>           <none>
+web-6fd95444b5-qvz5x           1/1     Running   0             8h    10.42.0.116   inet4031   <none>           <none>
+
+Exit code: 0

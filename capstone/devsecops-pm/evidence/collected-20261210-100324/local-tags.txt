@@ -1,0 +1,7 @@
+Command: git tag -n
+Time: Thu Dec 10 10:03:30 AM UTC 2026
+
+v1.0.0          Release 1.0.0: web image week-4-web:v2, bounded home page query, hardened workload, gated pipeline
+v1.1.0          Release 1.1.0: web image week-4-web:v3, non-root container image
+
+Exit code: 0

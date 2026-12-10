@@ -1,0 +1,5 @@
+Command: kubectl get deploy web -o jsonpath={.spec.template.spec.containers[0].image}
+Time: Thu Dec 10 10:03:39 AM UTC 2026
+
+docker.io/library/week-4-web:v3
+Exit code: 0

@@ -4,6 +4,15 @@
 
 - Roll back web image to v2 (release 1.0.0) (851459c)
 - Merge pull request #38 from andrewrakow07/rollback-to-v1-0-0 (7e2250d)
+- Roll forward to release 1.1.0 and add changelog and rollback evidence (89c6774)
+- Merge pull request #39 from andrewrakow07/roll-forward-v1-1-0 (a65eb59)
+- Add final documents, decision records, runbook and tfvars example (43616d2)
+- Add final documents, decision records, runbook and tfvars example (b4cde18)
+- Merge pull request #40 from andrewrakow07/add-final-docs (51c8cb0)
+- Fix diagram code fence in architecture (28793ab)
+- Merge pull request #41 from andrewrakow07/fix-diagram-fence (42e443b)
+- Rewrite documents in plain text (5ded479)
+- Merge pull request #42 from andrewrakow07/plain-text-docs (d06069f)
 ## v1.1.0 (2026-12-10)
 
 - Add gate runs, release 1.0.0 evidence and QA results (5e905eb)

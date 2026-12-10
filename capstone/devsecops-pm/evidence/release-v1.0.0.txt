@@ -1,0 +1,5 @@
+Thu Dec 10 01:06:22 AM UTC 2026
+v1.0.0          Release 1.0.0: web image week-4-web:v2, bounded home page query, hardened workload, gated pipeline
+a25488484690b6e20de35e819e68143350ca4b55	refs/tags/v1.0.0
+d9efe04ec1a57fea43523189a618c9f5132108f8	refs/tags/v1.0.0^{}
+28:          image             = "docker.io/library/week-4-web:v2"

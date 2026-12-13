@@ -1,0 +1,7 @@
+Command: crontab -l
+Time: Thu Dec 10 10:03:40 AM UTC 2026
+
+*/2 * * * * /home/vboxuser1/inet4031-andrewrakow07/week-7/deploy.sh >> /home/vboxuser1/deploy.log 2>&1
+*/5 * * * * /home/vboxuser1/inet4031-andrewrakow07/week-9/backup.sh >> /home/vboxuser1/backup.log 2>&1
+
+Exit code: 0

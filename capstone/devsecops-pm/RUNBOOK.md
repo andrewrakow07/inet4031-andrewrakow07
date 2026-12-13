@@ -64,3 +64,6 @@ deploy.sh skips a deploy while the folder is on a branch other than master, so r
 deploy.sh stops with BLOCKED if a plan would delete or replace anything. Read the plan with tofu plan in week-5 before approving it.
 The shellcheck rules SC2016 and SC2012 are turned off in .shellcheckrc on purpose. The variables must expand inside the database pod, and ls with the time option picks the newest backup.
 The protect-master ruleset was missing on December 10, 2026 and was recreated from week-8/ruleset.json.
+
+Collect fresh evidence
+Run ./capstone/devsecops-pm/collect-evidence.sh from the repo folder. It only reads. It saves tool versions, the ruleset, the required checks, the tags, the check results for the recorded pull requests, the hook run, the cluster state and the health page into a new dated folder under capstone/devsecops-pm/evidence.

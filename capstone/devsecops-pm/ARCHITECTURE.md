@@ -5,29 +5,8 @@ Harborlight runs an incident tracker for its support desk. Marcus wants fewer ba
 
 Diagram
 
-    MY VM                                      GITHUB
-    -----                                      ------
-    local hooks catch mistakes
-          |
-          |  push a branch
-          v
-                                               pull request
-                                                    |
-                                                    v
-                                               checks run
-                                               (3 required, 4 extra)
-                                                    |
-                                                    v
-                                               merge to master ----> release tags
-                                                    |
-    deploy script asks GitHub every 2 minutes       |
-          ^-----------------------------------------+
-          |
-          v
-    OpenTofu applies the change
-          |
-          v
-    k3s cluster: web app, database, monitoring
+<img width="360" height="480" alt="AB252E91-D887-4267-B3EF-B7E02385011F_4_5005_c" src="https://github.com/user-attachments/assets/e4b7c523-2829-40f7-a8c2-efa087911260" />
+
 
 Release flow
     build image -> import into k3s -> point web.tf at it -> pull request

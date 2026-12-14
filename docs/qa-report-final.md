@@ -19,10 +19,10 @@ Success criteria
 5. Stakeholder documents: done. Roadmap, RACI chart, risk register and status report.
 
 Rebuild
-The result is in REBUILD-GAPS.md.
+Not done. See REBUILD-GAPS.md.
 
 Rework required
-Anything the rebuild found is listed in REBUILD-GAPS.md.
+Run the rebuild on a fresh VM and fix the README steps it finds.
 
 Sign off
 Andrew Rakow, author and tester.

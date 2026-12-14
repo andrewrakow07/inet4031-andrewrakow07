@@ -1,12 +1,12 @@
 # Changelog
 
-## v1.1.0 (2026-12-10)
+## v1.1.0 
 
 - Add gate runs, release 1.0.0 evidence and QA results (5e905eb)
 - Merge pull request #36 from andrewrakow07/add-gate-runs-and-release (163e9d9)
 - Release 1.1.0: run the web image v3 as non-root (5fe2ee4)
 - Merge pull request #37 from andrewrakow07/release-1-1-0 (a8d36fc)
-## v1.0.0 (2026-12-10)
+## v1.0.0 
 
 - feat: add week 3 starter application files (c6bd563)
 - chore: ignore .env before it exists (abb699e)

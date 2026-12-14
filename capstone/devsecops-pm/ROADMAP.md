@@ -9,7 +9,7 @@ Review date: December 13, 2026.
 
 3. Second version and a practice rollback. December 11. Proof we can go back to the older version in under 5 minutes. Owner: Andrew. Done.
 
-4. Rebuild and demo. December 13. Proof the whole system can be rebuilt from the instructions. Owner: Andrew. In progress.
+4. Rebuild and demo. December 13. Proof the whole system can be rebuilt from the instructions. Owner: Andrew. Demo done, rebuild not done.
 
 Not in scope
 New paid services, moving off the single server, and changes to the three required checks.
